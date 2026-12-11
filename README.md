@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Luana Dias** (CRN2 15866D), nutricionista em emagrecimento, nutrição esportiva e saúde da mulher em Gravataí/RS e on-line, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira e Izabel Campos), com a paleta do símbolo dela (os destaques do Instagram): verde-folha (`#4F7128` nos botões e destaques; `#3A5220` nos blocos escuros), o verde-limão da seta do símbolo (`#7FAE45`) e o verde-claro (`#C6DFA0`) sobre o verde escuro, sobre o creme quente da foto do hero (`#F8F7F1` e `#EEF2E4`).
+Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira e Izabel Campos), com a paleta do símbolo dela (os destaques do Instagram): o verde `#445829` nos botões, destaques, etiquetas e blocos escuros, o verde-limão da seta do símbolo (`#7FAE45`) nos detalhes e o verde-claro (`#D3E6B4`) sobre o verde, sobre o creme quente da foto do hero (`#F8F7F1` e `#EEF2E4`).
 
 ## Stack
 

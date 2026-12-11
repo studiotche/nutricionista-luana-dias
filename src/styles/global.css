@@ -25,32 +25,31 @@
 }
 
 :root {
-  /* Identidade visual Luana Dias: o verde do símbolo dela (os destaques do Instagram @nutri_luanadias), com o "L" em
-     verde-folha escuro (#445829) e a seta em verde-limão (#7FAE45), sobre o creme quente da foto do hero. Verde-folha
-     (#4F7128) nos botões, nas etiquetas e nos destaques; verde mais fechado (#3A5220) nos blocos escuros; verde-claro
-     (#C6DFA0) sobre o verde escuro. */
+  /* Identidade visual Luana Dias: o verde do símbolo dela (#445829, o "L" dos destaques do Instagram
+     @nutri_luanadias) nos botões, nas etiquetas, nos destaques e nos blocos escuros, com a seta em verde-limão
+     (#7FAE45) nos detalhes, sobre o creme quente da foto do hero. Verde-claro (#D3E6B4) sobre o verde. */
   --ink: #23281D;
   --muted: #5E6158;
   --cream: #EEF2E4;
   --paper: #F8F7F1;
   --papper: #F8F7F1;
-  --sage: #4F7128;
-  --sage-dark: #3F5C22;
+  --sage: #445829;
+  --sage-dark: #36471F;
   --sage-tint: #EEF3E3;
-  --btn-rose: #4F7128;
-  --btn-rose-hover: #3A5220;
-  --terracotta: #3F5C22;
-  --terracotta-deep: #2F441A;
-  --terracotta-light: #C6DFA0;
-  /* Números da faixa de diferenciais, sobre o verde escuro. */
-  --gold: #C6DFA0;
+  --btn-rose: #445829;
+  --btn-rose-hover: #36471F;
+  --terracotta: #445829;
+  --terracotta-deep: #36471F;
+  --terracotta-light: #D3E6B4;
+  /* Números da faixa de diferenciais, sobre o verde. */
+  --gold: #D3E6B4;
   /* Verde dos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
-  --pink: #4F7128;
-  --pink-light: #C6DFA0;
-  --coral: #C6DFA0;
-  --line: rgba(79, 113, 40, 0.18);
-  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o verde do símbolo, mais fechado. */
-  --block: #3A5220;
+  --pink: #445829;
+  --pink-light: #D3E6B4;
+  --coral: #D3E6B4;
+  --line: rgba(68, 88, 41, 0.18);
+  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o verde do símbolo. */
+  --block: #445829;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
@@ -316,7 +315,7 @@ a {
 .button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(79, 113, 40, .5);
+  outline: 3px solid rgba(68, 88, 41, .5);
   outline-offset: 4px;
 }
 
@@ -344,7 +343,7 @@ summary:focus-visible {
   justify-content: center;
   text-align: center;
   color: var(--sage-dark);
-  border-bottom: 1px solid rgba(79, 113, 40, .4);
+  border-bottom: 1px solid rgba(68, 88, 41, .4);
   padding-block: 6px;
   font-weight: 600;
   transition: color .28s ease, border-color .28s ease, gap .3s cubic-bezier(.22, .61, .36, 1);
@@ -501,12 +500,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Verde-claro (#C6DFA0) sobre o verde escuro (#3A5220): contraste ~6:1 (AA). */
+  /* Verde-claro (#D3E6B4) sobre o verde (#445829): contraste ~5,9:1 (AA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Creme (#EEF2E4) sobre o verde escuro (#3A5220): contraste ~7,7:1 (AAA). */
+  /* Creme (#EEF2E4) sobre o verde (#445829): contraste ~6,9:1 (AA). */
   color: var(--cream);
 }
 
@@ -558,7 +557,7 @@ summary:focus-visible {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 5px rgba(79, 113, 40, .2);
+  box-shadow: 0 0 0 5px rgba(68, 88, 41, .2);
 }
 
 .image-frame {
@@ -2309,7 +2308,7 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Verde-claro sobre o verde escuro: contraste ~6:1 (AA). */
+  /* Verde-claro sobre o verde: contraste ~5,9:1 (AA). */
   color: var(--pink-light);
 }
 
@@ -2325,11 +2324,11 @@ body.menu-open {
   color: var(--terracotta-deep);
 }
 
-/* Destaques dos títulos no verde-folha fechado: ~7:1 sobre o fundo claro.
-   Os textos pequenos (eyebrows) usam o verde --pink (~5:1). */
+/* Destaques dos títulos no verde do símbolo: ~7,3:1 sobre o fundo claro.
+   Os textos pequenos (eyebrows) usam o mesmo verde. */
 .highlight,
 .hero h1 .highlight {
-  color: #3F5C22;
+  color: #445829;
 }
 
 /* Selo "LD" do Sobre no verde-claro do símbolo, com texto escuro. */
@@ -2339,7 +2338,7 @@ body.menu-open {
 }
 
 /* Detalhes em verde: etiquetas (eyebrows) das seções e do cartão do hero.
-   Verde #4F7128 sobre o fundo claro: ~5:1 (AA); verde-claro sobre o verde escuro: ~6:1 (AA). */
+   Verde #445829 sobre o fundo claro: ~7,3:1 (AAA); verde-claro sobre o verde: ~5,9:1 (AA). */
 .eyebrow,
 .eyebrow-light,
 .services-section .eyebrow-light,
