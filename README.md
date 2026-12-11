@@ -2,7 +2,7 @@
 
 Site institucional estático, responsivo e otimizado para SEO local da **Luana Dias** (CRN2 15866D), nutricionista em emagrecimento, nutrição esportiva e saúde da mulher em Gravataí/RS e on-line, com dados estruturados (Schema.org) e conversão via WhatsApp.
 
-Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira e Izabel Campos), com a paleta tirada das fotos dela: verde-oliva amarronzado da jaqueta (`#57503A`; `#463F2D` nos blocos escuros), dourado-caramelo do bordado e da calça (`#84612F`; `#DCC193` sobre o oliva) e o creme quente da parede da foto do hero (`#F7F2EA` e `#EEE6D9`).
+Base: template Astro do Studio Tchê (o mesmo dos sites da Lenara Limberger, Talia Guimarães, Caroline Piacheski, Beatriz Oliveira e Izabel Campos), com a paleta do símbolo dela (os destaques do Instagram): verde-folha (`#4F7128` nos botões e destaques; `#3A5220` nos blocos escuros), o verde-limão da seta do símbolo (`#7FAE45`) e o verde-claro (`#C6DFA0`) sobre o verde escuro, sobre o creme quente da foto do hero (`#F8F7F1` e `#EEF2E4`).
 
 ## Stack
 
@@ -20,7 +20,7 @@ Todos os dados estão em `src/data/site.ts`. Fontes usadas:
 
 ## Logo
 
-Não encontramos um logo dela publicado, então foi criado um logo tipográfico provisório: monograma "LD" e "Luana Dias" em Cormorant Garamond, "NUTRICIONISTA" em Cinzel, no oliva e dourado do uniforme. Se ela tiver um logo, vale substituir `logo-nutricionista-luana-dias.svg` (e a versão `-branco.svg`).
+Recriado em vetor a partir do símbolo dos destaques do Instagram dela: um "L" em verde-folha escuro e uma seta em verde-limão que, juntos, formam o "D". Ao lado, "Luana Dias" em Cormorant Garamond e "NUTRICIONISTA" em Cinzel. Se ela tiver os arquivos originais do logo, vale substituir `logo-nutricionista-luana-dias.svg` (e a versão `-branco.svg`).
 
 ## Imagens que mudam por cliente
 
@@ -37,7 +37,7 @@ Em `public/assets/images/`, todas em WebP:
 
 ## Pendências antes da publicação definitiva
 
-- Logo oficial, se existir.
+- Arquivos originais do logo, se existirem.
 - O site antigo dela (nutricionistaluanadias.com.br), linkado no Google, não carregou: confirmar se o domínio deve apontar para este site.
 - Confirmar um e-mail de contato.
 

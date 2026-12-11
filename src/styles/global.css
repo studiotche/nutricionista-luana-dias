@@ -25,36 +25,37 @@
 }
 
 :root {
-  /* Identidade visual Luana Dias, ajustada à foto do hero: fundos no creme quente da parede (#F7F2EA e #EEE6D9),
-     o verde-oliva amarronzado da jaqueta (#57503A; #463F2D nos blocos escuros) e o dourado-caramelo do bordado e
-     da calça (#84612F; #DCC193 sobre o oliva). Oliva na estrutura, nos botões e nos destaques; dourado nos detalhes. */
-  --ink: #2A251C;
-  --muted: #655E55;
-  --cream: #EEE6D9;
-  --paper: #F7F2EA;
-  --papper: #F7F2EA;
-  --sage: #57503A;
-  --sage-dark: #463F2D;
-  --sage-tint: #F2EBDF;
-  --btn-rose: #57503A;
-  --btn-rose-hover: #84612F;
-  --terracotta: #463F2D;
-  --terracotta-deep: #383224;
-  --terracotta-light: #DCC193;
-  /* Números da faixa de diferenciais, sobre o oliva. */
-  --gold: #DCC193;
-  /* Dourado dos detalhes: etiquetas das seções, setas, ícones do FAQ, hover dos botões e marcadores. */
-  --pink: #84612F;
-  --pink-light: #DCC193;
-  --coral: #DCC193;
-  --line: rgba(87, 80, 58, 0.18);
-  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o oliva da jaqueta, um tom mais fechado. */
-  --block: #463F2D;
+  /* Identidade visual Luana Dias: o verde do símbolo dela (os destaques do Instagram @nutri_luanadias), com o "L" em
+     verde-folha escuro (#445829) e a seta em verde-limão (#7FAE45), sobre o creme quente da foto do hero. Verde-folha
+     (#4F7128) nos botões, nas etiquetas e nos destaques; verde mais fechado (#3A5220) nos blocos escuros; verde-claro
+     (#C6DFA0) sobre o verde escuro. */
+  --ink: #23281D;
+  --muted: #5E6158;
+  --cream: #EEF2E4;
+  --paper: #F8F7F1;
+  --papper: #F8F7F1;
+  --sage: #4F7128;
+  --sage-dark: #3F5C22;
+  --sage-tint: #EEF3E3;
+  --btn-rose: #4F7128;
+  --btn-rose-hover: #3A5220;
+  --terracotta: #3F5C22;
+  --terracotta-deep: #2F441A;
+  --terracotta-light: #C6DFA0;
+  /* Números da faixa de diferenciais, sobre o verde escuro. */
+  --gold: #C6DFA0;
+  /* Verde dos detalhes: etiquetas das seções, setas, ícones do FAQ e marcadores. */
+  --pink: #4F7128;
+  --pink-light: #C6DFA0;
+  --coral: #C6DFA0;
+  --line: rgba(79, 113, 40, 0.18);
+  /* Fundo dos blocos escuros (faixa de diferenciais, Sobre, contato e rodapé): o verde do símbolo, mais fechado. */
+  --block: #3A5220;
   --white: #ffffff;
   --serif: "Newsreader", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --display: var(--sans);
-  --shadow: 0 24px 70px rgba(42, 37, 28, 0.10);
+  --shadow: 0 24px 70px rgba(35, 40, 29, 0.10);
 }
 
 * {
@@ -221,7 +222,7 @@ a {
   display: flex;
   align-items: center;
   gap: 24px;
-  color: #2A251C;
+  color: #23281D;
   font-size: .88rem;
   font-weight: 600;
 }
@@ -264,8 +265,8 @@ a {
 }
 
 .hamburger:hover {
-  background: rgba(42, 37, 28, .04);
-  border-color: rgba(42, 37, 28, .3);
+  background: rgba(35, 40, 29, .04);
+  border-color: rgba(35, 40, 29, .3);
 }
 
 .hamburger:active {
@@ -315,7 +316,7 @@ a {
 .button:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid rgba(87, 80, 58, .5);
+  outline: 3px solid rgba(79, 113, 40, .5);
   outline-offset: 4px;
 }
 
@@ -343,7 +344,7 @@ summary:focus-visible {
   justify-content: center;
   text-align: center;
   color: var(--sage-dark);
-  border-bottom: 1px solid rgba(87, 80, 58, .4);
+  border-bottom: 1px solid rgba(79, 113, 40, .4);
   padding-block: 6px;
   font-weight: 600;
   transition: color .28s ease, border-color .28s ease, gap .3s cubic-bezier(.22, .61, .36, 1);
@@ -500,12 +501,12 @@ summary:focus-visible {
 }
 
 .about-copy h2 .highlight {
-  /* Dourado claro (#DCC193) sobre o oliva (#463F2D): contraste ~6:1 (AA). */
+  /* Verde-claro (#C6DFA0) sobre o verde escuro (#3A5220): contraste ~6:1 (AA). */
   color: var(--terracotta-light);
 }
 
 .contact-card h2 .highlight {
-  /* Creme (#EEE6D9) sobre o oliva (#463F2D): contraste ~8,4:1 (AAA). */
+  /* Creme (#EEF2E4) sobre o verde escuro (#3A5220): contraste ~7,7:1 (AAA). */
   color: var(--cream);
 }
 
@@ -521,7 +522,7 @@ summary:focus-visible {
 .lead {
   max-width: 520px;
   margin: 26px 0 32px;
-  color: #2A251C;
+  color: #23281D;
   font-size: clamp(1.02rem, 1.35vw, 1.16rem);
   line-height: 1.72;
 }
@@ -557,7 +558,7 @@ summary:focus-visible {
   height: 8px;
   border-radius: 50%;
   background: var(--terracotta);
-  box-shadow: 0 0 0 5px rgba(87, 80, 58, .2);
+  box-shadow: 0 0 0 5px rgba(79, 113, 40, .2);
 }
 
 .image-frame {
@@ -579,7 +580,7 @@ summary:focus-visible {
   bottom: 104px;
   min-width: 220px;
   background: var(--paper);
-  box-shadow: 0 16px 45px rgba(42, 37, 28, .14);
+  box-shadow: 0 16px 45px rgba(35, 40, 29, .14);
   padding: 20px 23px;
   border-left: 4px solid var(--terracotta);
   border-radius: 4px;
@@ -815,7 +816,7 @@ summary:focus-visible {
   display: flex;
   flex-direction: column;
   padding: 32px 34px 30px;
-  border: 1px solid rgba(42, 37, 28, .11);
+  border: 1px solid rgba(35, 40, 29, .11);
   border-radius: 4px;
   background: var(--paper);
 }
@@ -1016,7 +1017,7 @@ summary:focus-visible {
 }
 
 .google-rating:hover {
-  border-color: rgba(42, 37, 28, .3);
+  border-color: rgba(35, 40, 29, .3);
   background: #fff;
   transform: translateY(-2px);
 }
@@ -1082,7 +1083,7 @@ summary:focus-visible {
 
 .testimonial-card blockquote {
   margin: 22px 0 28px;
-  color: #2A251C;
+  color: #23281D;
   font-family: var(--sans);
   font-size: 1rem;
   line-height: 1.55;
@@ -1288,7 +1289,7 @@ summary:focus-visible {
 }
 
 .faq-list details:hover {
-  background: rgba(42, 37, 28, .02);
+  background: rgba(35, 40, 29, .02);
 }
 
 .faq-list summary {
@@ -1350,7 +1351,7 @@ summary:focus-visible {
 
 .faq-list summary:hover span {
   border-color: var(--line);
-  background: rgba(42, 37, 28, .04);
+  background: rgba(35, 40, 29, .04);
 }
 
 .faq-list details[open] summary span {
@@ -1780,7 +1781,7 @@ body.menu-open {
 .mobile-menu-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(42, 37, 28, .55);
+  background: rgba(35, 40, 29, .55);
   opacity: 0;
   transition: opacity .3s ease;
 }
@@ -1794,7 +1795,7 @@ body.menu-open {
   display: flex;
   flex-direction: column;
   background: var(--paper);
-  box-shadow: -24px 0 60px rgba(42, 37, 28, .25);
+  box-shadow: -24px 0 60px rgba(35, 40, 29, .25);
   padding: 24px 30px 34px;
   transform: translateX(100%);
   transition: transform .38s cubic-bezier(.22, .61, .36, 1);
@@ -1831,7 +1832,7 @@ body.menu-open {
 }
 
 .menu-close:hover {
-  background: rgba(42, 37, 28, .05);
+  background: rgba(35, 40, 29, .05);
   transform: rotate(90deg);
 }
 
@@ -2308,7 +2309,7 @@ body.menu-open {
 }
 /* Textos e botões claros sobre os blocos escuros (o eyebrow e o botão usavam a mesma cor do fundo) */
 .about-section .eyebrow-light {
-  /* Dourado claro sobre o oliva: contraste ~6:1 (AA). */
+  /* Verde-claro sobre o verde escuro: contraste ~6:1 (AA). */
   color: var(--pink-light);
 }
 
@@ -2324,21 +2325,21 @@ body.menu-open {
   color: var(--terracotta-deep);
 }
 
-/* Destaques dos títulos no oliva fechado: ~9,4:1 sobre o fundo claro.
-   Os textos pequenos (eyebrows) usam o dourado --pink (~5:1). */
+/* Destaques dos títulos no verde-folha fechado: ~7:1 sobre o fundo claro.
+   Os textos pequenos (eyebrows) usam o verde --pink (~5:1). */
 .highlight,
 .hero h1 .highlight {
-  color: #463F2D;
+  color: #3F5C22;
 }
 
-/* Selo "LD" do Sobre no dourado do bordado, com texto escuro. */
+/* Selo "LD" do Sobre no verde-claro do símbolo, com texto escuro. */
 .signature-card {
   background: var(--coral);
   color: var(--ink);
 }
 
-/* Detalhes em dourado: etiquetas (eyebrows) das seções e do cartão do hero.
-   Dourado #84612F sobre o fundo claro: ~5:1 (AA); dourado claro sobre o oliva: ~6:1 (AA). */
+/* Detalhes em verde: etiquetas (eyebrows) das seções e do cartão do hero.
+   Verde #4F7128 sobre o fundo claro: ~5:1 (AA); verde-claro sobre o verde escuro: ~6:1 (AA). */
 .eyebrow,
 .eyebrow-light,
 .services-section .eyebrow-light,

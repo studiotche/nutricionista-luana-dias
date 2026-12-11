@@ -4,7 +4,7 @@
 //   dela no consultório.
 // - Instagram @nutri_luanadias: bio ("CRN2 15866D · Pós-Graduada em Nutrição Esportiva, Emagrecimento e Saúde da
 //   Mulher · Gravataí/RS e on-line para o mundo") e formação na Unisinos.
-// - Identidade visual: o verde-oliva e o bordado dourado do uniforme e o verde-sálvia da parede do consultório.
+// - Identidade visual: o símbolo dos destaques do Instagram ("L" verde-folha + seta verde-limão) e o creme da foto do hero.
 
 const googleProfile =
   "https://www.google.com/maps/place/Nutricionista+Luana+Dias/@-29.9421894,-50.9934847,17z/data=!4m6!3m5!1s0x951973b4ec39eddb:0x62b413f8b7e08924!8m2!3d-29.9421894!4d-50.9934847!16s%2Fg%2F11rclm04vc";
