@@ -92,7 +92,7 @@ export const site = {
     about: "Nutricionista Luana Dias, de vestido verde, sorrindo junto à janela com vista para Gravataí",
     consultorio:
       "Nutricionista Luana Dias sentada à mesa do consultório, com o notebook e o adipômetro sobre a bancada",
-    atendimento: "Nutricionista Luana Dias sorrindo, de jaqueta verde-oliva, no consultório com plantas ao fundo",
+    atendimento: "Nutricionista Luana Dias na formatura em Nutrição, de beca preta com jabô de renda branca",
   },
   assets: {
     logo: "/assets/images/logo-nutricionista-luana-dias.svg",
@@ -103,7 +103,7 @@ export const site = {
     processBg: "/assets/images/fundo-folhas-luana-dias.webp",
     favicon: "/assets/images/favicon-luana-dias.webp",
     consultorio: "/assets/images/consultorio-luana-dias.webp",
-    atendimento: "/assets/images/jaqueta-luana-dias.webp",
+    atendimento: "/assets/images/formatura-luana-dias.webp",
   },
 } as const;
 
