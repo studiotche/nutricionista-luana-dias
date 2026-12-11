@@ -28,7 +28,7 @@ Em `public/assets/images/`, todas em WebP:
 
 | Imagem | Arquivo | Tamanho | Origem |
 | --- | --- | --- | --- |
-| Fundo do hero (desktop e celular) | `hero-luana-dias.webp` · `hero-mobile-luana-dias.webp` | 1920×1000 (foto à direita, lado esquerdo claro para o texto) · 800×850 | Foto dela de jaqueta no consultório (Google) |
+| Fundo do hero (desktop e celular) | `hero-luana-dias.webp` · `hero-mobile-luana-dias.webp` | 1920×1000 · 800×850 (recorte centrado nela) | Foto dela de jaqueta com o monograma ao fundo, enviada pelo estúdio |
 | Prévia de link (Open Graph) | `og-luana-dias.webp` | 1200×630 | Hero + logo |
 | Sobre a profissional | `sobre-luana-dias.webp` | 920×1200 | Foto dela de vestido verde (Google) |
 | Galeria (consultório) | `consultorio-luana-dias.webp` | 1160×760 | Foto dela à mesa (Google) |
